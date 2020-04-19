@@ -5,7 +5,10 @@ A process has this memory spaces
 * Literals
 * Instructions
 
+![memory](https://github.com/jazminsofiaf/process_examples/blob/master/HOY4C.png)
+
 But do not forget that this is virtual memory managed by the kernel, making an ilusion to the process that he has all the space available 
+![virtual](https://github.com/jazminsofiaf/process_examples/blob/master/virtualaddresses.jpg)
 
 **fork()**
 the kernel do:
