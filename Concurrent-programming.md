@@ -31,11 +31,3 @@ We can save a problem by decomposition into several concurrent problems. The sma
 An example of perform improvements is the merge sort algorithm, given an array the two sort algorithm of each half can be run in parallel. And the merge when the two finished. 	
 
 
-# Syscall 
-**fork()**
-the kernel do:
-1. reserves a place for the child in the  process table
-1. assign an id to the child process
-1. make a copy of the context of the father process
-1. return the new identifier (process id) to the father
-
