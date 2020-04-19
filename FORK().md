@@ -13,3 +13,5 @@ the kernel do:
 1. assign an id to the child process
 1. make a copy of the context of the father process in à new process space
 1. return the new identifier (process id) to the father
+
+![fork](https://github.com/jazminsofiaf/process_examples/blob/master/Process.gif)
