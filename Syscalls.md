@@ -35,14 +35,16 @@ the child heredity
 
 `getppid() `: return the process id of the parent
 
-`exit(): ends thread`
+`exit()`: ends thread
 when the child ends the exit(n) code is returned to the parent. 
 * If the process ends their children are adopted by init process. 
 * the kernel free all the resources
 * the process is in zombie state (the register is in the kernel process table)
 * when the status code is readed the process is deleted
 
-to sincronize process
+to sincronize process:
+
+
 `wait() `: the parent wait until any child is finish
 
 `waitpid() `: the parent wait until a specific child is finished
