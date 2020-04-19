@@ -26,4 +26,16 @@ the child heredity
 1. group process
 1. nice value (priority)
 1. working directory
-1. open files table 	
+1. open files table 
+
+
+sleep() : do nothing some time
+getpid() : return the process id
+getppid() : return the process id of the parent
+exit(): ends thread
+when the child ends the exit(n) code is returned to the parent. 
+* If the process ends their children are adopted by init process. 
+* the kernel free all the resources
+* the process is in zombie state (the register is in the kernel process table)
+* when the status code is readed the process is deleted
+	
