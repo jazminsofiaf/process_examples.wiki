@@ -29,10 +29,10 @@ the child heredity
 1. open files table 
 
 
-sleep() : do nothing some time
-getpid() : return the process id
-getppid() : return the process id of the parent
-exit(): ends thread
+`sleep() : do nothing some time`
+`getpid() : return the process id`
+`getppid() : return the process id of the parent`
+`exit(): ends thread`
 when the child ends the exit(n) code is returned to the parent. 
 * If the process ends their children are adopted by init process. 
 * the kernel free all the resources
