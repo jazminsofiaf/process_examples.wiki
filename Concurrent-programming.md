@@ -1,4 +1,4 @@
-
+# Some definitions
 ## Program
 data set, assignments and flow control instructions that compile to machine instructions, which are executed sequentially in a processor and access data stored in main memory or secondary memories.
 ## Concurrent Program
@@ -16,9 +16,6 @@ is the concurrent execution of several independent programs on one processor.
 ## Parallel system
 System compound with many programs that execute simultaneously in different process. 
 		 	 	 		
-			
-				
-					
 						
 ## Multitasking:
 execution of multiple process concurrently in certain period of time. The scheduler (part of the kernel of the operation system) is in charge of coordinate the access to the processor				
@@ -33,6 +30,8 @@ The key of successful multiprogramming is that ensure that different process use
 We can save a problem by decomposition into several concurrent problems. The smaller the task the more potential concurrency but the higher the overhead. 
 An example of perform improvements is the merge sort algorithm, given an array the two sort algorithm of each half can be run in parallel. And the merge when the two finished. 	
 
+
+# Syscall 
 **fork()**
 the kernel do:
 1. reserves a place for the child in the  process table
