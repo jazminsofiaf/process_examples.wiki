@@ -18,3 +18,10 @@ the kernel do:
 1. return the new identifier (process id) to the father
 
 ![fork](https://github.com/jazminsofiaf/process_examples/blob/master/Process.gif)
+
+
+the child heredity 
+1. group process
+1. nice value (priority)
+1. working directory
+1. open files table 	
