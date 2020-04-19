@@ -19,6 +19,8 @@ the kernel do:
 
 ![fork](https://github.com/jazminsofiaf/process_examples/blob/master/pics/Process.gif)
 
+![thread](https://github.com/jazminsofiaf/process_examples/blob/master/pics/Single-Threaded-Process-and-Multi-Threaded-Process.png)
+
 
 the child heredity 
 1. group process
